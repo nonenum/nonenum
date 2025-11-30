@@ -5,7 +5,7 @@
 ⌨️ Programming hobbyist insterested in 3D graphics, and digital signal processing.<br>
 🎹 Worked on basic graphics engines, audio effect, and basic substractive synth plugins.<br>
 ☁️ Made a basic kanban-style todo web app called [Cumulus](https://nonenum.github.io/cumulus/).<br>
-🚊 Knows *Java*, *Python*, *HTML*, *Javascript*, *CSS*.<br>
+🚊 Knows *Java*, *Python*, *HTML*, *Kotlin*.<br>
 📜 Learning *C++*, and *Dart*.
 
 # 💻 Tech Stack
