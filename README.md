@@ -24,11 +24,6 @@
 ![](https://nirzak-streak-stats.vercel.app/?user=nonenum&theme=omni&hide_border=true)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=nonenum&theme=omni&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=nonenum&limit=5&theme=omni&combine_all_yearly_contributions=true)
-
-[![](https://visitcount.itsvg.in/api?id=nonenum&icon=0&color=0)](https://visitcount.itsvg.in)
-
 # 🌁 My Inspirations
 
 <!-- BEGIN YOUTUBE-CARDS -->
